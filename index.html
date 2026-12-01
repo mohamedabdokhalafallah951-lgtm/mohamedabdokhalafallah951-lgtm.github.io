@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Mohamed Abdo Khalafallah</title>
+<meta name="description" content="Dr Mohamed Abdo Khalafallah, MBBCh: physician, clinical researcher and biostatistician. Publications, research, teaching and contact.">
+<meta property="og:title" content="Dr Mohamed Abdo Khalafallah · MAK Lab">
+<meta property="og:description" content="Physician and clinical researcher in biostatistics, evidence synthesis and medical writing.">
+<meta property="og:url" content="https://mohamedabdokhalafallah951-lgtm.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm academic portfolio — a clinician-researcher's front door
+   IDEA: a forest plot / lab seal: evidence pooled into one clear estimate
+   PICTURE: the MAK Lab rosette seal on a gold-shine sun, its ring slowly turning, over a cobalt field
+   COLOUR and TYPE: MAK Lab tokens — cobalt field, gold accent, navy ink, cloud ground; Sora headings, Inter body
+   LAYOUT: cobalt hero band, sticky section nav, cards on cloud, navy closing band */
+:root{color-scheme:light dark;
+--cobalt:#3D4BCC;--gold:#EBB842;--golddk:#8A6A22;--navy:#0F1238;--peach:#FF9E80;
+--bg:light-dark(#F6F5F0,#0F1238);--card:light-dark(#FFFFFF,#181C4A);--ink:light-dark(#0F1238,#F1F1FA);
+--body:light-dark(#2A2D52,#D6D8F0);--slate:light-dark(#5A5F86,#A9ADD6);--line:light-dark(#E3E2EE,#2B3070);
+--accent:light-dark(#3D4BCC,#9DA6FF);--tint:light-dark(#E6E8F8,#232C8F);--goldtxt:light-dark(#8A6A22,#EBB842)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--body);font:16.5px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.sora{font-family:Sora,"Segoe UI",Arial,sans-serif;color:var(--ink);margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+h3{font-size:18px;font-weight:700;line-height:1.3}
+a{color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.lede{max-width:68ch;color:var(--slate);margin:10px 0 28px}
+.pill{display:inline-block;font:700 12.5px/1 Sora,sans-serif;padding:8px 14px;border-radius:99px;background:var(--cobalt);color:#fff}
+.pill.g{background:var(--gold);color:var(--navy)}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1.5px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:9px;font:800 17px Sora,sans-serif;color:var(--ink);text-decoration:none;flex:none}
+.brand b{color:var(--accent)}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;text-decoration:none;color:var(--slate);font:600 14px Sora,sans-serif;padding:10px 12px;border-radius:99px;min-height:44px;display:flex;align-items:center}
+.links a.on{background:var(--cobalt);color:#fff}
+
+/* hero */
+.hero{background:#3D4BCC;color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(48px,6vw,90px)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(38px,5.6vw,66px);font-weight:800;letter-spacing:-.04em;line-height:1.02;margin:18px 0 14px}
+.hero h1 span{display:block;color:#EBB842}
+.hero p{color:#DDE0FF;max-width:56ch;font-size:17.5px}
+.ring{position:absolute;width:420px;height:420px;border:44px solid #232C8F;border-radius:50%;left:-180px;bottom:-240px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;font:700 15px Sora,sans-serif;text-decoration:none;border:2px solid transparent}
+.btn.gold{background:#EBB842;color:#0F1238}
+.btn.ghost{border-color:#C9CDFF;color:#fff}
+.btn.ghost:hover{background:#fff;color:#3D4BCC}
+.sealbox{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+.sun{position:absolute;inset:4%;border-radius:50%;background:linear-gradient(135deg,#FADA70,#EBB842 55%,#CC922D)}
+.photo{position:absolute;inset:9%;width:82%;height:82%;border-radius:50%;object-fit:cover;object-position:center top;border:7px solid #0F1238;background:#d9d9d9}
+.sealbox svg{position:absolute;width:36%;height:36%;left:-3%;bottom:-1%}
+#ringtxt{transform-origin:130px 130px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#ringtxt{animation:none}html{scroll-behavior:auto}.rv{transition:none!important}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:-46px;position:relative;z-index:2}
+.stat{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px 18px 16px}
+.stat .n{font:800 clamp(30px,3.4vw,42px)/1 Sora,sans-serif;color:var(--accent);letter-spacing:-.03em}
+.stat .l{font:700 14px/1.3 Sora,sans-serif;color:var(--ink);margin-top:8px}
+.stat .s{font-size:13px;color:var(--slate);margin-top:4px}
+.stat.aw{background:#0F1238;border-color:#0F1238}.stat.aw .n{color:#EBB842}.stat.aw .l{color:#fff}.stat.aw .s{color:#C9CDFF}
+
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+.seek{background:var(--tint);border-radius:20px;padding:22px}
+.seek li{margin:6px 0}
+.comp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.comp .card{cursor:pointer;transition:border-color .2s}
+.comp .card:hover,.comp .card[aria-expanded=true]{border-color:var(--accent)}
+.comp .badge{width:42px;height:42px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font:800 16px Sora;margin-bottom:12px}
+.comp .more{color:var(--body);font-size:15px;margin-top:8px;display:none}
+.comp [aria-expanded=true] .more{display:block}
+.comp .hint{font-size:13px;color:var(--slate);margin-top:6px}
+
+/* timeline */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 14px Sora,sans-serif}
+.tab[aria-selected=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.tl{position:relative;padding-left:28px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;background:var(--line);border-radius:3px}
+.ti{position:relative;margin-bottom:16px}
+.ti::before{content:"";position:absolute;left:-26px;top:24px;width:15px;height:15px;border-radius:50%;background:var(--gold);border:3px solid var(--bg)}
+.ti .when{font:700 13px Sora,sans-serif;color:var(--goldtxt)}
+.ti .where{color:var(--slate);font-size:14.5px;margin:2px 0 8px}
+.ti ul{margin:0;padding-left:18px}.ti li{margin:4px 0}
+
+/* interests */
+.ints{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ints .card h3{display:flex;gap:10px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{font-size:13px;padding:5px 10px;border-radius:99px;background:var(--tint);color:var(--ink)}
+
+/* publications */
+.ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.search{flex:1 1 260px;min-height:46px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px Inter,sans-serif;padding:0 18px}
+.fbtn{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Sora,sans-serif}
+.fbtn[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+:root[data-theme=dark] .fbtn[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .fbtn[aria-pressed=true]{background:var(--gold);color:var(--navy)}}
+.count{font-size:14px;color:var(--slate);margin:6px 0 16px}
+.pub{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:start;padding:16px 18px;border-radius:18px;background:var(--card);border:1.5px solid var(--line);margin-bottom:10px}
+.pub .yr{font:800 16px Sora,sans-serif;color:var(--accent)}
+.pub .t{font:700 15.5px/1.4 Sora,sans-serif;color:var(--ink)}
+.pub .a{font-size:14px;color:var(--slate);margin-top:4px}
+.pub .a b{color:var(--ink)}
+.pub .j{font-size:14px;margin-top:3px;font-style:italic}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font:700 11.5px Sora,sans-serif;padding:4px 9px;border-radius:99px;background:var(--tint);color:var(--ink)}
+.tag.f{background:#EBB842;color:#0F1238}
+.pact{display:flex;flex-direction:column;gap:6px}
+.sm{min-height:36px;padding:0 12px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--accent);font:700 12.5px Sora,sans-serif;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.empty{padding:28px;text-align:center;color:var(--slate)}
+
+/* talks */
+.talks{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.talk .m{font:700 13px Sora,sans-serif;color:var(--goldtxt)}
+.talk .fmt{display:inline-block;margin-top:10px}
+.talk.star{background:#0F1238;border-color:#0F1238}.talk.star h3{color:#fff}.talk.star .m{color:#EBB842}.talk.star p{color:#C9CDFF}
+
+/* teaching */
+.meter{margin:14px 0}
+.meter .row{display:flex;justify-content:space-between;font:700 14px Sora,sans-serif;color:var(--ink)}
+.bar{height:12px;border-radius:99px;background:var(--tint);margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--cobalt);transition:width 1.2s ease}
+.bar.g i{background:var(--gold)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+
+/* referees / contact */
+.closing{background:#0F1238;color:#C9CDFF;position:relative;overflow:hidden}
+.closing h2,.closing h3{color:#fff}
+.closing .card{background:#181C4A;border-color:#2B3070}
+.closing .card p{margin:6px 0}
+.closing a{color:#EBB842}
+.closing .ring2{position:absolute;width:360px;height:360px;border:40px solid #3D4BCC;border-radius:50%;right:-150px;top:-150px}
+.contact{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:16px}
+.cline{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cline span{overflow-wrap:anywhere;color:#fff}
+.closing .sm{border-color:#3D4BCC;color:#EBB842}
+footer{background:#0F1238;color:#A9ADD6;font-size:14px;border-top:1.5px solid #232C8F;padding:20px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:#EBB842;color:#0F1238;font:700 14px Sora,sans-serif;padding:12px 20px;border-radius:99px;transition:transform .3s;z-index:50}
+.toast.show{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.sealbox{max-width:320px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat.aw{grid-column:1/-1}.comp,.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.links{display:none}.pub{grid-template-columns:minmax(0,1fr)}.pact{flex-direction:row}.sealbox{max-width:260px}.ring{display:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a class="brand" href="#top"><svg width="30" height="30" viewBox="0 0 260 260" aria-hidden="true"><use href="#sealmini"/></svg>MAK <b>Lab</b></a>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#interests">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="hero band" id="top">
+  <div class="ring" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill g">MBBCh, Alexandria University</span>
+      <h1>Mohamed Abdo <span>Khalafallah</span></h1>
+      <p>Physician and clinical researcher in biostatistics, evidence synthesis and medical writing. My work spans more than ten specialties, from shoulder surgery to interventional cardiology, and I teach research methods to doctors and students.</p>
+      <div class="cta">
+        <a class="btn gold" href="#publications">Explore publications</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="sealbox">
+      <div class="sun"></div>
+      <img class="photo" src="photo.jpg" alt="Dr Mohamed Abdo Khalafallah in a white coat with a stethoscope" width="720" height="720">
+      <svg viewBox="0 0 260 260" role="img" aria-label="MAK Lab rosette seal">
+        <defs>
+          <linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FADA70"/><stop offset=".55" stop-color="#EBB842"/><stop offset="1" stop-color="#CC922D"/></linearGradient>
+          <path id="circ" d="M130,130 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/>
+          <g id="sealmini">
+            <polygon id="star" fill="#0F1238"/>
+            <circle cx="130" cy="130" r="104" fill="#0F1238"/>
+            <circle cx="130" cy="130" r="74" fill="#3D4BCC"/>
+            <text y="140" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="40" fill="#fff"><tspan x="98">M</tspan><tspan x="163">K</tspan></text>
+            <path d="M118 140 L130 108 L142 140" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M114 126 H146 M114 121 V131 M146 121 V131" stroke="#FF9E80" stroke-width="3" fill="none"/>
+            <polygon points="130,120 137,126 130,132 123,126" fill="#FF9E80"/>
+            <rect x="104" y="152" width="52" height="20" rx="10" fill="#FF9E80"/>
+            <text x="130" y="167" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="13" letter-spacing="2" fill="#3B1307">LAB</text>
+          </g>
+        </defs>
+        <polygon id="starbig" fill="#0F1238"/>
+        <circle cx="130" cy="130" r="104" fill="#0F1238"/>
+        <g id="ringtxt"><text font-family="Sora,sans-serif" font-weight="700" font-size="11" letter-spacing="1.6" fill="#EBB842"><textPath href="#circ" textLength="545" lengthAdjust="spacing">MOHAMED ABDO KHALAFALLAH • CLINICAL RESEARCH • BIOSTATISTICS •</textPath></text></g>
+        <circle cx="130" cy="130" r="74" fill="#3D4BCC"/>
+        <text y="140" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="40" fill="#fff"><tspan x="98">M</tspan><tspan x="163">K</tspan></text>
+        <path d="M118 140 L130 108 L142 140" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M114 126 H146 M114 121 V131 M146 121 V131" stroke="#FF9E80" stroke-width="3" fill="none"/>
+        <polygon points="130,120 137,126 130,132 123,126" fill="#FF9E80"/>
+        <rect x="104" y="152" width="52" height="20" rx="10" fill="#FF9E80"/>
+        <text x="130" y="167" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="13" letter-spacing="2" fill="#3B1307">LAB</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="stats" id="stats">
+    <div class="stat"><div class="n" data-to="24">0</div><div class="l">Journal articles</div><div class="s">Peer reviewed, 2025–2026</div></div>
+    <div class="stat"><div class="n" data-to="7">0</div><div class="l">First or corresponding author</div><div class="s">KSSTA, Shoulder Elbow, BMC</div></div>
+    <div class="stat"><div class="n" data-to="18">0</div><div class="l">Congress abstracts</div><div class="s">AHA, TCT, BOA, SICOT, ESSKA</div></div>
+    <div class="stat"><div class="n" data-to="100" data-suf="+">0</div><div class="l">Teaching hours</div><div class="s">Research methods and statistics</div></div>
+    <div class="stat aw"><div class="n">2026</div><div class="l">SICOT Best Oral Award</div><div class="s">Hull Deformity Course, Kyoto</div></div>
+  </div>
+  <p class="count" style="margin-top:12px">Counts as of November 2026, checked against PubMed and Google Scholar.</p>
+</div></section>
+
+<section class="band" id="about" style="padding-top:8px"><div class="wrap">
+  <div class="two rv">
+    <div>
+      <span class="pill">About</span>
+      <h2 style="margin-top:14px">Where clinical care and rigorous research meet</h2>
+      <p>I am an Alexandria-trained physician (MBBCh 2025), now completing my rotating internship, with four years of work in clinical research, biostatistics and evidence synthesis. My articles appear in journals including KSSTA, BMC Infectious Diseases, Obesity Surgery, the Journal of Cardiology and the Annals of Vascular Surgery.</p>
+      <p>My strengths are study design and protocols; systematic reviews and meta-analyses to PRISMA 2020 and GRADE standards, including network meta-analysis and trial sequential analysis; statistical analysis of primary data, including explainable machine learning; and medical writing from protocol to publication. I hold NIH Good Clinical Practice certification, lead two clinical audits and have managed large multinational research teams through MedDots Academy and the UK-based OrthoGlobe collaborative.</p>
+    </div>
+    <div class="seek">
+      <h3>Open to</h3>
+      <ul>
+        <li>Postgraduate clinical training, including residency through the Match</li>
+        <li>Clinical and academic research fellowships</li>
+        <li>Freelance biostatistics, evidence synthesis and medical writing</li>
+        <li>Research, writing, data analysis or project roles in CROs</li>
+      </ul>
+      <a class="btn gold" href="#contact" style="margin-top:8px">Discuss a project</a>
+    </div>
+  </div>
+  <div class="comp" id="comp"></div>
+</div></section>
+
+<section class="band" id="experience" style="background:var(--card);border-block:1.5px solid var(--line)"><div class="wrap">
+  <span class="pill">Experience</span>
+  <h2 style="margin:14px 0 22px">Clinical work, research and leadership</h2>
+  <div class="tabs" role="tablist" id="xtabs"></div>
+  <div class="tl" id="xlist" role="tabpanel"></div>
+</div></section>
+
+<section class="band" id="interests"><div class="wrap">
+  <span class="pill">Research interests</span>
+  <h2 style="margin-top:14px">Evidence across more than ten specialties</h2>
+  <p class="lede">Choose a field to see the matching publications.</p>
+  <div class="ints" id="ints"></div>
+</div></section>
+
+<section class="band" id="publications" style="background:var(--card);border-block:1.5px solid var(--line)"><div class="wrap">
+  <span class="pill">Publications</span>
+  <h2 style="margin:14px 0 20px">Peer-reviewed articles, abstracts and preprints</h2>
+  <div class="ptools">
+    <input class="search" id="q" type="search" placeholder="Search title, author, journal…" aria-label="Search publications">
+  </div>
+  <div class="ptools" id="filters"></div>
+  <div class="count" id="count" aria-live="polite"></div>
+  <div id="plist"></div>
+</div></section>
+
+<section class="band" id="talks"><div class="wrap">
+  <span class="pill">Presentations</span>
+  <h2 style="margin:14px 0 22px">National and international meetings</h2>
+  <div class="talks" id="tlist"></div>
+</div></section>
+
+<section class="band" id="teaching" style="background:var(--card);border-block:1.5px solid var(--line)"><div class="wrap">
+  <span class="pill g">Teaching and peer review</span>
+  <h2 style="margin:14px 0 22px">Teaching research to the next generation</h2>
+  <div class="grid3">
+    <div class="card rv">
+      <h3>OrthoXcel Research Courses</h3>
+      <p class="count" style="margin:4px 0 0">Main lecturer, 1st and 2nd editions, Mar and Oct 2026. With BEOS, CPD accredited.</p>
+      <div class="meter"><div class="row"><span>Course quality</span><span>8.7 / 10</span></div><div class="bar"><i data-w="87"></i></div></div>
+      <div class="meter"><div class="row"><span>Instructor</span><span>4.6 / 5</span></div><div class="bar g"><i data-w="92"></i></div></div>
+      <div class="meter"><div class="row"><span>Would recommend</span><span>17 of 19</span></div><div class="bar"><i data-w="89"></i></div></div>
+    </div>
+    <div class="card rv">
+      <h3>Hours taught</h3>
+      <div class="meter"><div class="row"><span>Medical students and early-career researchers</span><span>~75 h</span></div><div class="bar"><i data-w="75"></i></div></div>
+      <div class="meter"><div class="row"><span>UK and NHS doctors, online</span><span>~25 h</span></div><div class="bar g"><i data-w="25"></i></div></div>
+      <p style="font-size:15px">Research methods, biostatistics, sample size, systematic review and meta-analysis, academic writing and the responsible use of AI tools in research.</p>
+    </div>
+    <div class="card rv">
+      <h3>Peer review and editorial work</h3>
+      <p style="font-size:15px;margin:8px 0">Associate Editor, <i>Clinical Standard</i> (2026–present).</p>
+      <div class="meter"><div class="row"><span>Springer Nature (4 journals)</span><span>7</span></div><div class="bar"><i data-w="47"></i></div></div>
+      <div class="meter"><div class="row"><span>Cureus</span><span>7</span></div><div class="bar g"><i data-w="47"></i></div></div>
+      <div class="meter"><div class="row"><span>Archives of Bone and Joint Surgery</span><span>1</span></div><div class="bar"><i data-w="7"></i></div></div>
+    </div>
+  </div>
+  <div class="grid3" style="margin-top:14px">
+    <div class="card rv"><h3>Clinical audits</h3><p style="font-size:15px">Lead on two audits at Alexandria University Hospitals: 12-lead ECG recording quality (first cycle complete, nine-member team) and ABG sampling practice (data collection, Nov 2026).</p></div>
+    <div class="card rv"><h3>Certification</h3><p style="font-size:15px">NIH Good Clinical Practice (valid to Oct 2029); Elsevier Certified Peer Reviewer; 63 surgical-skills modules accredited by the Royal College of Surgeons of England.</p></div>
+    <div class="card rv"><h3>Memberships</h3><p style="font-size:15px">ISAKOS (#184304), American College of Cardiology, British-Egyptian Orthopaedic Society, OrthoGlobe steering committee.</p></div>
+  </div>
+</div></section>
+
+<section class="band closing" id="contact">
+  <div class="ring2" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <span class="pill g">Contact and referees</span>
+    <h2 style="margin:14px 0 8px">Let's build the evidence together</h2>
+    <p style="max-width:60ch">For collaborations, biostatistics or writing projects, teaching invitations or training positions, email, call or message me on WhatsApp.</p>
+    <div class="contact">
+      <div class="card"><h3>Email</h3><div class="cline"><span>mohamedabdokhalafallah951@gmail.com</span><button class="sm" data-copy="mohamedabdokhalafallah951@gmail.com">Copy</button></div></div>
+      <div class="card"><h3>Phone</h3><div class="cline"><span style="white-space:nowrap">+20 120 893 6261</span><a class="sm" href="tel:+201208936261">Call</a><button class="sm" data-copy="+201208936261">Copy</button></div></div>
+      <div class="card"><h3>WhatsApp</h3><div class="cline"><span style="white-space:nowrap">+20 120 893 6261</span><a class="sm" href="https://wa.me/201208936261">Chat</a></div></div>
+      <div class="card"><h3>ORCID</h3><div class="cline"><span>0009-0000-1454-2589</span><a class="sm" href="https://orcid.org/0009-0000-1454-2589">Open</a></div></div>
+      <div class="card"><h3>ResearchGate</h3><div class="cline"><span>Mohamed-Khalafallah-5</span><a class="sm" href="https://www.researchgate.net/profile/Mohamed-Khalafallah-5">Open</a></div></div>
+    </div>
+    <div class="card" id="qrcard" style="display:flex;gap:18px;align-items:center;margin-top:12px;flex-wrap:wrap"><div id="qr" style="width:120px;background:#fff;border-radius:12px;padding:6px;flex:none"></div><div><h3>Scan to open this site</h3><p>Point a phone camera at the code to share this page.</p></div></div>
+    <h3 style="margin:36px 0 12px;font-size:22px">Referees</h3>
+    <div class="contact" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+      <div class="card"><h3>Prof Mohamed A. Imam</h3><p>Consultant Trauma and Orthopaedic Surgeon; Clinical Lead of Trauma Surgery, Rowley Bristow Orthopaedic Unit, Ashford and St Peter's Hospitals NHS FT, UK. Professor of Digital Health and Executive Medical Director, Smart Health Centre, University of East London.</p><div class="cline"><span>M.imam1@nhs.net</span><button class="sm" data-copy="M.imam1@nhs.net">Copy</button></div></div>
+      <div class="card"><h3>Prof Mohamed A. Soliman Hashem</h3><p>Consultant Trauma and Orthopaedic Surgeon (Arthroplasty and Foot and Ankle), Frimley Health NHS Foundation Trust, UK. Senior Consultant, Egyptian Medical Syndicate.</p><div class="cline"><span>orthoxcel@gmail.com</span><button class="sm" data-copy="orthoxcel@gmail.com">Copy</button></div></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>MAK Lab · Khalafallah</span><span>Updated November 2026</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// rosette star points
+const pts=[];for(let i=0;i<48;i++){const r=i%2?114:126,a=Math.PI*i/24-Math.PI/2;pts.push((130+r*Math.cos(a)).toFixed(1)+','+(130+r*Math.sin(a)).toFixed(1))}
+$('#starbig').setAttribute('points',pts.join(' '));
+$('#star').setAttribute('points',pts.join(' '));$('#star').setAttribute('fill','#EBB842');
+
+// competencies
+const comp=[
+['Clinical research and GCP','NIH GCP certified','Study design and protocols, PROSPERO registration, cohort, survey and retrospective database studies, and clinical audit design.'],
+['Biostatistics and data science','R, Stata, SPSS, RevMan','Pairwise and network meta-analysis, meta-regression, trial sequential analysis, regression and survival analysis, sample size, nomograms and explainable machine learning.'],
+['Evidence synthesis','PRISMA 2020 and GRADE','Searching PubMed, Embase, Scopus, Web of Science and Cochrane; dual screening in Rayyan; RoB 2, ROBINS-I and Newcastle–Ottawa; GRADE certainty.'],
+['Medical writing','Protocol to publication','Full IMRaD manuscripts, abstracts, posters and podium talks, and responses to reviewers for specialty and general journals.'],
+['Project and team leadership','25+ projects led','Team-science projects with hundreds of researchers through MedDots Academy; remote multinational author teams; a nine-member audit team.'],
+['Clinical practice','Rotating internship','Ward care, acute admissions and on-call duties at Alexandria University Hospitals, after clerkships in seven specialty areas.']];
+$('#comp').innerHTML=comp.map((c,i)=>`<div class="card rv" role="button" tabindex="0" aria-expanded="false"><div class="badge">${i+1}</div><h3>${c[0]}</h3><div class="hint">${c[1]}</div><div class="more">${c[2]}</div></div>`).join('');
+$$('#comp .card').forEach(c=>{const t=()=>c.setAttribute('aria-expanded',c.getAttribute('aria-expanded')!=='true');c.onclick=t;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
+
+// experience
+const X={
+'Research':[
+['2023 – present','Steering Committee Member and Lead Researcher, OrthoGlobe Research Collaborative','Smart Health Centre, University of East London, UK (Director: Prof Mohamed A. Imam)',['Lead evidence-synthesis and clinical projects with UK consultant surgeons, with first-author outputs in KSSTA, Shoulder & Elbow (×2), Current Infectious Disease Reports and the Archives of Bone and Joint Surgery.','Primary research including a five-year femoral neck fracture cohort (Eur Geriatr Med 2026) and a study of missed syndesmotic injuries in Weber B fractures (BOA 2026 podium).','Shape research strategy and support digital and AI projects in orthopaedics.']],
+['2022 – present','Freelance Clinical Researcher and Biostatistician','International, multinational teams',['More than 10 primary and 50 secondary research projects; led more than 25 as first author, principal investigator or methodological lead.','Statistical lead for pairwise and network meta-analyses and trial sequential analysis, plus machine-learning work on 12,085 patients (BMC Rheumatol 2025) and a nationwide infective endocarditis cohort (BMC Infect Dis 2026, corresponding author).']]],
+'Clinical':[
+['2026 – present','Intern Doctor (House Officer), Rotating Internship','Alexandria University Hospitals, Egypt',['Medical and surgical rotations under consultant supervision: ward care, acute admissions and on-call duties.']],
+['2022 – 2025','Clinical Clerkships, Years 4–6','Alexandria University Hospitals, Egypt',['General Surgery and Trauma & Orthopaedics, Emergency Medicine, Internal Medicine and Cardiology, Anaesthesia and ICU, Obstetrics & Gynaecology, Paediatrics and Neurology.','Presented cases on ward rounds and at multidisciplinary meetings; assisted in theatre, including fracture care.']],
+['2025','MBBCh','Faculty of Medicine, Alexandria University',[]]],
+'Leadership':[
+['2026 – present','Associate Editor, Clinical Standard','Meridian Publishers; Surgical Editor-in-Chief Prof Mohamed A. Imam',['Editorial decision support, reviewer selection and manuscript triage.']],
+['2023 – 2025','Research Project Lead, MedDots Academy','Remote, multinational',['Led large team-science projects with hundreds of researchers, from concept and protocol to peer-reviewed publication.']],
+['Sep 2026 – present','Audit Lead, 12-Lead ECG Recording Quality','Oncology Department, Alexandria University Hospitals',['Led a nine-member team; first cycle complete, re-audit planned.']],
+['Oct 2026 – present','Audit Lead, ABG Sampling Practice','Internal Medicine, Alexandria University Hospitals',['Eight audit standards against the AARC guideline; prospective observation of at least 100 procedures.']]],
+'Awards':[
+['Oct 2026','Hull Deformity Course SICOT Award, Best Oral Presentation','SICOT, Kyoto, Japan',['Antibiotic-loaded bone substitutes versus debridement alone in diabetic foot osteomyelitis (co-author, second of seven).']],
+['2025','ISAKOS Congress Registration Scholarship','International Society of Arthroscopy, Knee Surgery and Orthopaedic Sports Medicine',[]]]};
+const xt=$('#xtabs');xt.innerHTML=Object.keys(X).map((k,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-k="${k}">${k}</button>`).join('');
+const showX=k=>{$$('#xtabs .tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));$('#xlist').innerHTML=X[k].map(e=>`<div class="ti card"><div class="when">${e[0]}</div><h3>${e[1]}</h3><div class="where">${e[2]}</div>${e[3].length?'<ul>'+e[3].map(l=>`<li>${l}</li>`).join('')+'</ul>':''}</div>`).join('')};
+xt.onclick=e=>{const b=e.target.closest('.tab');if(b)showX(b.dataset.k)};showX('Research');
+
+// publications: [year, authors, title, journal, doi, type, field, roles]
+const P=[
+[2026,'Elbana MK, Amin A, Ahmed GM, Mohamed Mostafa ME, Sherif A, Khalafallah MA','Machine learning-derived discordance between predicted mortality risk and valve surgery utilisation in infective endocarditis: a nationwide population-level analysis including injection drug use-associated disease','BMC Infect Dis. 2026 Nov [Epub ahead of print]','10.1186/s12879-026-14599-3','Article','Infection','C,P'],
+[2026,'Hashem M, Taha O, Shaalan A, Elgamal M, Khalafallah MA, et al.','Awareness, not seniority, is associated with change in tourniquet practice for ankle fracture fixation: an international cross-sectional survey','Cureus. 2026 Nov','10.7759/cureus.119305','Article','Orthopaedics','P'],
+[2026,'Lasslett C, Reddy R, Giritharan G, Tamasios S, Dewan R, Khalafallah MA, Hassan AA, Imam MA','Deep learning for real-time image interpretation in arthroscopy: a systematic review of classification, segmentation, and detection tasks','Eurasian J Med. 2026;58(4):1-7','10.5152/eurasianjmed.2026.261415','Article','Orthopaedics',''],
+[2026,'Khalafallah MA, Abdelhady E, Mohamed MI, Hamoda AM, et al., Imam MA','The fifteen commandments to reduce the risk of periprosthetic joint infection in orthopedic surgeries: a systematic review of the available evidence','Arch Bone Jt Surg. 2026','10.22038/abjs.2026.91018.4118','Article','Orthopaedics','F'],
+[2026,'Khalafallah MA, Hall OK, Elmenawy Z, Ibrahim KSM, et al., Imam MA','Quadriceps tendon autograft provides comparable stability and functional outcomes with lower donor-site morbidity than bone-patellar tendon-bone: a systematic review and meta-analysis of 15 randomized controlled trials with GRADE evidence','Knee Surg Sports Traumatol Arthrosc. 2026 [Epub ahead of print]','10.1002/ksa.70499','Article','Orthopaedics','F'],
+[2026,'Cara J, Mir B, Khalafallah MA, Muir D, Narvani A, Khaleel A, Imam MA','Outcomes after initial nonoperative management of undisplaced intracapsular femoral neck fractures: a five-year single-centre cohort study with structured literature review','Eur Geriatr Med. 2026;17(5):2811-22','10.1007/s41999-026-01580-1','Article','Orthopaedics','P'],
+[2026,'Hassaan AM, Hassan AA, Abdelkhalik WS, et al., Khalafallah MA','Efficacy and safety of MIPO versus ORIF in distal tibial fractures: a systematic review and meta-analysis','J Orthop Traumatol. 2026','','Article','Orthopaedics',''],
+[2026,'Abdelhady E, Khalafallah MA, Alkajah HA, Elmahadi RR, Willer BL, Tobias JD','Telemedicine-enabled surgical outreach across the surgical continuum to bridge the gap in low- and middle-income countries: lessons from the COVID-19 era and applications beyond','Telemed J E Health. 2026;32(9):875-86','10.1177/15305627261453274','Article','Surgery','S'],
+[2026,'Wagdy M, Khalafallah MA, Hussein HK, et al., Heikal Y','Evaluating the role of ketamine in multimodal analgesia for postoperative pain management in bariatric surgery: a meta-analysis of randomized controlled trials','Obes Surg. 2026;36(4):1988-2002','10.1007/s11695-026-08595-4','Article','Anaesthesia','S'],
+[2026,'Elgamal A, Helal AA, Darwish MY, et al., Khalafallah MA, Nada EA, Abdelmageed H','Transperineal laser ablation for benign prostatic hyperplasia: a systematic review and meta-analysis','Arab J Interv Radiol. 2026;10(1):7-23','10.4103/ajir.ajir-d-25-00001','Article','Surgery',''],
+[2026,'Abdelaziz O, Zayed ZG, Khalafallah MA, Elsayed AM, Elhois IS, Elmenawi KA','Comparative clinical efficacy and safety of perioperative systemic glucocorticoids in primary unilateral total hip arthroplasty: a GRADE-assessed meta-analysis of randomized controlled trials','Arthroplasty. 2026;8(1):40','10.1186/s42836-026-00397-4','Article','Orthopaedics',''],
+[2026,'Kholeif Z, Mohamed AE, Elnady M, et al., Khalafallah MA, et al., Kietselaer B','Routine cerebral embolic protection during TAVR: a meta-analysis and trial sequential evidence from 11,000 randomized patients','J Cardiol. 2026 [Epub ahead of print]','10.1016/j.jjcc.2026.05.001','Article','Cardiology',''],
+[2026,'Abdelaziz O, Zayed ZG, Khalafallah MA, Hanafy MA, Hadhoud AM, Elmenawi KA','Glucagon-like peptide-1 receptor agonists in total joint arthroplasty: a comprehensive systematic review of what orthopaedic surgeons should know','Arthroplasty. 2026;8(1):23','10.1186/s42836-026-00375-w','Article','Orthopaedics',''],
+[2026,'Khalafallah MA, Hassan AA, Badawy SG, Waleed M, Abouelmaati D, Imam MA','Coding vs. culture: how artificial intelligence is transforming bone, joint, skin, and soft tissue infection management','Curr Infect Dis Rep. 2026;28(1):2','10.1007/s11908-025-00873-z','Article','Infection','F'],
+[2025,'Elmesiry AM, Ibrahim AS, Elabd HA, et al., Khalafallah MA, Hassan AA','Calibrated, explainable machine learning on routine laboratory data to characterize diagnostic assignment patterns in rheumatic diseases: a retrospective study of 12,085 patients','BMC Rheumatol. 2025;10(1):10','10.1186/s41927-025-00607-7','Article','Infection','P'],
+[2025,'Abdelaziz O, Zayed ZG, Khalafallah MA, Elsayed AM, Hanafi MA','Impact of perioperative glucocorticoids on glycemic control, PONV, and acute pain after primary bilateral total knee arthroplasty: a systematic review and meta-analysis of randomized controlled trials','J Orthop Surg Res. 2025;20(1):1066','10.1186/s13018-025-06521-5','Article','Orthopaedics',''],
+[2025,'Hashem M, Elbeshbeshy M, Khalafallah M, Othman YA, Al-Saqili A, Ghobashy AA','Optimizing venous thromboembolism prophylaxis in Achilles tendon rupture: a systematic review of current evidence and protocol recommendations','Cureus. 2025;17(10):e95184','10.7759/cureus.95184','Article','Orthopaedics',''],
+[2025,'Hassan AA, Khalafallah MA, Ismail NR, Menshawy E, et al.','Intubation conditions and neonatal outcomes with rocuronium versus suxamethonium in cesarean sections: a systematic review and meta-analysis','BMC Anesthesiol. 2025;25(1):476','10.1186/s12871-025-03321-6','Article','Anaesthesia',''],
+[2025,'Shalaan A, Khalafallah MA, Moqbel I, Elhois IS, Mahmoud YA, Hashem M','Surgery to strength: a literature review of postoperative rehabilitation for hindfoot surgeries','Cureus. 2025;17(9):e92640','10.7759/cureus.92640','Article','Orthopaedics',''],
+[2025,'Elbeshbeshy M, Khalafallah M, Fell A, Davies A, Hashem M','Impact of tendon gap on decision-making in acute Achilles tendon rupture: a systematic review','Cureus. 2025;17(9):e91902','10.7759/cureus.91902','Article','Orthopaedics',''],
+[2025,'Hassan AA, Sharaby SA, Elbosraty EE, et al., Khalafallah MA, Hammoda MI, Aboelsaad HY','Comparative safety and efficacy of transcarotid artery revascularization versus transfemoral carotid artery stenting: a systematic review and meta-analysis','Ann Vasc Surg. 2026;122:736-54','10.1016/j.avsg.2025.08.052','Article','Cardiology',''],
+[2025,'Khalafallah MA, Elsead JA, Aboud FA, Koraim BM, Elhois IS','Optimizing blood management in burn surgery: a meta-analysis of tranexamic acid vs. placebo','BMC Surg. 2025;25(1):294','10.1186/s12893-025-03014-4','Article','Surgery','F'],
+[2025,'Khalafallah MA, Shehata AR, Sharf Eldeen MM, et al., Narvani A, Imam MA','Optimizing lateralization and distalization shoulder angles in shoulder arthroplasty: a systematic review of functional outcomes and complication','Shoulder Elbow. 2026;18(2):225-36','10.1177/17585732251351864','Article','Orthopaedics','F'],
+[2025,'Khalafallah MA, Mohamed MI, Farrag MM, Bishara HA, Muir D, Narvani A, Calvo E, Imam MA','Partial repair versus superior capsule reconstruction in managing massive rotator cuff tears: a meta-analysis of the current evidence','Shoulder Elbow. 2026;18(1):20-31','10.1177/17585732251345137','Article','Orthopaedics','F'],
+[2025,'Kholeif Z, Mohamed A, Elnady M, et al., Khalafallah M, et al.','Cerebral embolic protection in transcatheter aortic valve replacement: an updated meta-analysis of 11,692 patients','Circulation. 2025;152(Suppl 3)','10.1161/circ.152.suppl_3.4365473','Abstract','Cardiology',''],
+[2025,'Mohamed A, Kholeif Z, Rashwan R, et al., Khalafallah M, et al.','TCT-969: The use of Impella in high-risk percutaneous coronary intervention: a systematic review and meta-analysis','J Am Coll Cardiol. 2025;86(17 Suppl):B414','10.1016/j.jacc.2025.09.1158','Abstract','Cardiology',''],
+[2025,'Rashwan R, Mohamed A, Kholeif Z, et al., Khalafallah M, et al.','TCT-713: Outcomes of left atrial appendage occlusion vs. direct oral anticoagulants in atrial fibrillation: a systematic review and meta-analysis','J Am Coll Cardiol. 2025;86(17 Suppl):B311-2','10.1016/j.jacc.2025.09.872','Abstract','Cardiology',''],
+[2025,'Rashwan R, Kholeif Z, Mohamed A, et al., Khalafallah M, et al.','TCT-162: Clinical outcomes of intravascular lithotripsy versus rotational atherectomy for coronary calcification: a comprehensive systematic review and meta-analysis','J Am Coll Cardiol. 2025;86(17 Suppl):B73','10.1016/j.jacc.2025.09.237','Abstract','Cardiology',''],
+[2023,'Elbeheiry M, Khalafallah M, Bersy MA, Mohamed AAA','Meta-analysis on ultrasound-guided hydrostatic saline enema reduction of childhood intussusception','QJM. 2023;116(Suppl 1):hcad069.282','','Abstract','Surgery','S'],
+[2026,'El Menawy Z, Khalafallah MA, Elmaleh N, Shalaan A, Hashem M','Missed unstable syndesmotic injuries in apparently stable Weber B fractures: prevalence and impact on patient outcomes','SSRN preprint. 2026','10.2139/ssrn.6615989','Preprint','Orthopaedics','S,P'],
+[2024,'Hammad EM, Ayoub M, Zidan TA, et al. (incl. Khalafallah MA)','The efficacy of home-based exercise in Parkinson patients compared to center-based exercise regarding the motor and non-motor functions: systematic review and meta-analysis','Research Square preprint. 2024','10.21203/rs.3.rs-5294633/v1','Preprint','Neurology',''],
+[2024,'Imam M, Yiu ACF, Salam A, et al., Khalafallah M, et al.; UKCOTS Collaborative; OrthoGlobe','A nomogram for prediction of 30-day morbidity and mortality in COVID-19 patients undergoing orthopaedic and trauma surgery','SSRN preprint. 2024','10.2139/ssrn.4850348','Preprint','Orthopaedics','P']];
+const RL={F:'First author',C:'Senior & corresponding',S:'Second author',P:'Primary data'};
+const FL=['All','Articles','Abstracts','Preprints','First / corresponding','Primary data'];
+let fsel='All',field='',query='';
+$('#filters').innerHTML=FL.map(f=>`<button class="fbtn" aria-pressed="${f==='All'}" data-f="${f}">${f}</button>`).join('')+`<button class="fbtn" id="fieldbtn" hidden></button>`;
+const match=p=>{
+  if(fsel==='Articles'&&p[5]!=='Article')return false;
+  if(fsel==='Abstracts'&&p[5]!=='Abstract')return false;
+  if(fsel==='Preprints'&&p[5]!=='Preprint')return false;
+  if(fsel==='First / corresponding'&&!/[FC]/.test(p[7]))return false;
+  if(fsel==='Primary data'&&!p[7].includes('P'))return false;
+  if(field&&p[6]!==field)return false;
+  if(query&&!(p[1]+' '+p[2]+' '+p[3]+' '+p[6]).toLowerCase().includes(query))return false;
+  return true};
+const renderP=()=>{
+  const L=P.filter(match);
+  $('#count').textContent=`Showing ${L.length} of ${P.length}`+(field?` · ${field}`:'');
+  $('#plist').innerHTML=L.length?L.map(p=>{
+    const au=esc(p[1]).replace(/Khalafallah MA?/g,m=>`<b>${m}</b>`);
+    const tags=[`<span class="tag">${p[5]}</span>`,`<span class="tag">${p[6]}</span>`].concat(p[7]?p[7].split(',').map(r=>`<span class="tag ${r==='F'||r==='C'?'f':''}">${RL[r]}</span>`):[]).join('');
+    const cite=esc(`${p[1]}. ${p[2]}. ${p[3]}.${p[4]?' doi: '+p[4]:''}`);
+    return `<article class="pub"><div class="yr">${p[0]}</div><div><div class="t">${esc(p[2])}</div><div class="a">${au}</div><div class="j">${esc(p[3])}</div><div class="tags">${tags}</div></div><div class="pact">${p[4]?`<a class="sm" href="https://doi.org/${esc(p[4])}">DOI</a>`:''}<button class="sm" data-copy="${cite}">Cite</button></div></article>`}).join(''):'<div class="empty">No publications match. Try another word or filter.</div>'};
+$('#filters').onclick=e=>{const b=e.target.closest('.fbtn');if(!b)return;if(b.id==='fieldbtn'){field='';b.hidden=true;renderP();return}fsel=b.dataset.f;$$('#filters .fbtn[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderP()};
+$('#q').oninput=e=>{query=e.target.value.trim().toLowerCase();renderP()};
+renderP();
+
+// interests
+const I=[
+['Orthopaedics','#3D4BCC','Shoulder, elbow, sports, foot and ankle, arthroplasty',['Rotator cuff tears','Reverse shoulder geometry','ACL graft choice','Weber B syndesmosis','Achilles rupture','Periprosthetic infection','GLP-1 RAs in arthroplasty']],
+['Cardiology','#0F1238','Cardiovascular and interventional',['Embolic protection in TAVR','Impella in high-risk PCI','LAAO vs DOACs','Intravascular lithotripsy','FFR-guided PCI','TCAR vs carotid stenting']],
+['Anaesthesia','#EBB842','Anaesthesia and perioperative care',['Ketamine after bariatric surgery','Rocuronium vs suxamethonium','Perioperative glucocorticoids']],
+['Infection','#C4553A','Infection, rheumatology and AI',['ML in infective endocarditis','Lab-based ML in rheumatic disease','AI in musculoskeletal infection','Diabetic foot osteomyelitis']],
+['Surgery','#6C78DC','General, burns, urology and digital surgery',['Tranexamic acid in burns','Laser ablation for BPH','Telemedicine surgical outreach','Paediatric intussusception']],
+['Neurology','#5A5F86','Neurology and rehabilitation',['Home-based exercise in Parkinson disease']]];
+$('#ints').innerHTML=I.map(i=>`<button class="card rv" style="text-align:left;cursor:pointer" data-field="${i[0]}"><h3><span class="dot" style="background:${i[1]}"></span>${i[0]}</h3><div class="count" style="margin:4px 0 0">${i[2]} · ${P.filter(p=>p[6]===i[0]).length} outputs</div><div class="chips">${i[3].map(c=>`<span class="chip">${c}</span>`).join('')}</div></button>`).join('');
+$('#ints').onclick=e=>{const b=e.target.closest('[data-field]');if(!b)return;field=b.dataset.field;const fb=$('#fieldbtn');fb.hidden=false;fb.setAttribute('aria-pressed','true');fb.textContent=field+'  ✕';renderP();$('#publications').scrollIntoView()};
+
+// talks
+const T=[
+['Oct 2026','SICOT World Congress, Hull Deformity Course, Kyoto','Antibiotic-loaded bone substitutes vs debridement alone in diabetic foot bony infection','Oral · Best Oral Award',1],
+['Nov 2026','British Trauma Society ASM, Birmingham','Lisfranc injury classification systems: validity, reliability and prognostic utility','Poster'],
+['Sep 2026','BOA Annual Congress, London','Missed unstable syndesmotic injuries in apparently stable Weber B fractures','Podium'],
+['2026','BOTA Annual Congress, UK','Missed unstable syndesmotic injuries in apparently stable Weber B fractures','Poster'],
+['May 2026','22nd ESSKA Congress, Prague','The "Pull-Over" technique for massive irreparable posterosuperior rotator cuff tears','ePoster'],
+['Nov 2025','AHA Scientific Sessions','Cerebral embolic protection in TAVR: updated meta-analysis of 11,692 patients','Abstract'],
+['Oct 2025','TCT 2025','Impella in high-risk PCI; LAAO vs DOACs; IVL vs rotational atherectomy','Abstracts ×3'],
+['Sep 2025','45th SICOT World Congress, Madrid','Lower trapezius tendon transfer for irreparable rotator cuff tears; digital evolution in orthopaedic writing','Abstracts ×2'],
+['Sep 2025','BOA Annual Congress, London','Rocuronium vs suxamethonium for caesarean section under general anaesthesia','Abstract'],
+['Jun 2025','BESS Annual Scientific Meeting, Brighton','Lateralisation and distalisation angles in shoulder arthroplasty outcomes','Abstract'],
+['Jun 2025','ISAKOS Biennial Congress, Munich','Nomogram for 30-day morbidity and mortality in COVID-19 orthopaedic patients','ePoster'],
+['May 2025','ANC 2025','Home-based exercise in Parkinson disease: systematic review and meta-analysis','Abstract'],
+['Apr 2025','TCT Middle East, Riyadh','FFR-guided vs angiography-guided PCI: meta-analysis of RCTs','Abstract'],
+['Sep 2024','BOA Annual Congress, Birmingham','Chronic liver disease and hip fracture risk: meta-analysis of over one million patients','Abstract']];
+$('#tlist').innerHTML=T.map(t=>`<div class="card talk rv ${t[4]?'star':''}"><div class="m">${t[0]} · ${t[1]}</div><h3 style="margin-top:8px">${t[2]}</h3><span class="pill ${t[4]?'g':''} fmt">${t[3]}</span></div>`).join('');
+
+// copy
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1800)};
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);toast('Copied to clipboard')}catch(_){toast('Select the text to copy it')}});
+
+// counters, reveal, bars
+const count=el=>{const to=+el.dataset.to,suf=el.dataset.suf||'',t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-(1-k)**3))+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;el.classList.add('in');el.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%');if(el.id==='stats')el.querySelectorAll('[data-to]').forEach(n=>reduce?n.textContent=n.dataset.to+(n.dataset.suf||''):count(n));io.unobserve(el)}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));io.observe($('#stats'));$$('.card').forEach(c=>{if(c.querySelector('.bar'))io.observe(c)});
+
+// active nav
+const secs=$$('#links a').map(a=>$(a.getAttribute('href')));
+const navio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)$$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>s&&navio.observe(s));
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{const box=document.getElementById('qr');
+ try{const q=qrcode(0,'H');q.addData(location.href.split('#')[0]);q.make();
+  box.innerHTML=q.createSvgTag({cellSize:4,margin:2,scalable:true}).replace(/fill="#000000"/g,'fill="#0F1238"');}
+ catch(e){document.getElementById('qrcard').hidden=true}}
+</script>
+</body>
+</html>
